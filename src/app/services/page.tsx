@@ -11,7 +11,7 @@ import { services } from "@/content/site";
 export const metadata: Metadata = {
   title: "Diensten",
   description:
-    "Woningschoonmaak, kantoorschoonmaak, opleveringsschoonmaak, glasbewassing, vloeronderhoud en specialistische reiniging. Bekijk wat elke dienst precies inhoudt.",
+    "Woningschoonmaak, kantoorschoonmaak,restaurantschoonmaak, opleveringsschoonmaak, glasbewassing, vloeronderhoud en specialistische reiniging. Bekijk wat elke dienst precies inhoudt.",
   alternates: { canonical: "/services" },
 };
 
@@ -21,7 +21,7 @@ export default function DienstenPage() {
       <PageHero
         eyebrow="Diensten"
         title="Diensten die passen bij hoe u werkt en woont"
-        intro="Zes diensten die wij structureel of eenmalig uitvoeren. Elke opdracht krijgt een eigen werkomschrijving, zodat volstrekt duidelijk is wat er gebeurt."
+        intro="Zeven diensten die wij structureel of eenmalig uitvoeren. Elke opdracht krijgt een eigen werkomschrijving, zodat volstrekt duidelijk is wat er gebeurt."
       />
 
       {/* Snelnavigatie */}

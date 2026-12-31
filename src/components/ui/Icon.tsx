@@ -20,6 +20,7 @@ export type IconName =
   | "mail"
   | "pin"
   | "whatsapp"
+  | "restaurant"
   | "menu"
   | "close"
   | "plus";
@@ -98,6 +99,12 @@ const paths: Record<IconName, React.ReactNode> = {
     <>
       <path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" />
       <circle cx="12" cy="10" r="2.5" />
+    </>
+  ),
+  restaurant: (
+    <>
+      <path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z" />
+      <path d="M6 17h12" />
     </>
   ),
   whatsapp: (

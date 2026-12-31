@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "multi services Amsterdam",
     "cleaning Amsterdam",
     "office cleaning",
+    "restaurants cleaning",
     "window cleaning",
     "logistics",
     "business services",

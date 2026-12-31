@@ -178,6 +178,23 @@ export const services: Service[] = [
     ],
     icon: "layers",
   },
+    {
+    slug: "restaurant-cleaning",
+    name: "Restaurant Cleaning",
+    audience: "Business",
+    summary:
+      "Cleaning for restaurants, cafés and kitchens, planned around your opening hours.",
+    body:
+      "We work outside service hours, so your team opens to a clean dining room and kitchen. A fixed contact person, a clear job description per area, and one invoice per month.",
+    includes: [
+      "Dining area, tables and chairs",
+      "Kitchen floors, walls and work surfaces",
+      "Bar, counter and coffee corner",
+      "Toilets and sanitary facilities",
+      "Waste management and separation",
+    ],
+    icon: "restaurant",
+  },
   {
     slug: "specialist cleaning",
     name: "Specialist Cleaning",
